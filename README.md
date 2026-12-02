@@ -55,7 +55,6 @@ Los resultados fueron obtenidos bajo diferentes condiciones experimentales.
 
 - `Toma/`: implementación y resultados experimentales.
 - `Almatrafi/`: notebooks, configuración y resultados experimentales.
-- `Comparacion/`: gráficos comparativos.
 
 ## Autora
 
